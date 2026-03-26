@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -rdynamic -Wl,--dependency-file=CMakeFiles/inh.dir/link.d CMakeFiles/inh.dir/main.cpp.o CMakeFiles/inh.dir/src/Samochod.cpp.o CMakeFiles/inh.dir/src/SamochodCiezarowy.cpp.o CMakeFiles/inh.dir/src/SamochodOsobowy.cpp.o CMakeFiles/inh.dir/src/Taxi.cpp.o CMakeFiles/inh.dir/src/functions.cpp.o -o inh
